@@ -11,7 +11,7 @@ You need:
 | UASR home folder <tt>&lt;workspace_loc&gt;/uasr</tt>
 |-
 | <tt>PATH</tt> || recommended
-| add the followings folders <tt>&lt;workspace_loc&gt;/uasr/scripts/dlabpro</tt> and <tt>&lt;workspace_loc&gt;/uasr/scripts/dlabpro/tools</tt>
+| add the following folders: <tt>&lt;workspace_loc&gt;/uasr/scripts/dlabpro</tt> and <tt>&lt;workspace_loc&gt;/uasr/scripts/dlabpro/tools</tt>
 |}
 
 =====2. Check-out=====
