@@ -9,7 +9,7 @@ You need:
 |-
 !colspan="2"|Eclipse Plug-Ins
 |-
-| Git or SVN team provider || required
+| a Git or SVN team provider || required
 |-
 | [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/updatesite dLabPro Plug-In] || recommended
 |}
