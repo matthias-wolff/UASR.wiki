@@ -2,7 +2,7 @@ These installation instructions use command line tools only. See [[Installation 
 
 ====Prerequisites====
 You need:
-* an SVN command line Client.
+* a Git or an SVN command line Client.
 
 ====Project Setup====
 =====1. Environment Variables=====
