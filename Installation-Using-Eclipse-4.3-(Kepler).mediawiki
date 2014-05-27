@@ -30,14 +30,14 @@ Using GIT (2a) - ''or'' - SVN (2b):
 * Git Repositories view
 ** Clone a GIT repository
 * Source Git Repository page
-** URI: https://github.com/matthias-wolff/dLabPro.git
+** URI: https://github.com/matthias-wolff/UASR.git
 ** enter GitHub credentials
 ** <code>Next></code>
 * Branch Selection page
 ** uncheck everything but "master"
 ** <code>Next></code>
 * Local Destination page
-** Directory: &lt;workspace_loc&gt;/dLabPro
+** Directory: &lt;workspace_loc&gt;/uasr
 ** <code>Finish</code> 
 * in Eclipse: File / New / Project...
 * proceed with 3.
@@ -47,44 +47,21 @@ Using GIT (2a) - ''or'' - SVN (2b):
 ** SVN / Project from SVN
 ** <code>Next></code>
 * Enter Repository Location Information page
-** URL: https://github.com/matthias-wolff/dLabPro
+** URL: https://github.com/matthias-wolff/UASR
 ** enter GitHub credentials
 ** <code>Next></code>
 * Select Resource page
-** URL: https://github.com/matthias-wolff/dLabPro'''/trunk'''
+** URL: https://github.com/matthias-wolff/UASR'''/trunk'''
 ** <code>Finish</code>
 * Check Out As page
 ** select: Check out as a Project using the New Project Wizard
 ** <code>Finish</code>
 * proceed with 3.
 
-=====3. Configure the CDT Project=====
+=====3. Configure the Project=====
 * Select a wizard page
-** select: C/C++ / C Project
+** select: General / Project
 ** <code>Next></code>
-* C Project page
-** Project name: dLabPro
-** Project type: Executable / Empty Project
-** Toolchains: Linux GCC, MinGW GCC, or any other appropriate
-** <code>Next></code>
-* Select Configurations page
-** uncheck: Debug
+* Project page
+** Project name: uasr
 ** <code>Finish</code>
-* Project / Properties / C/C++ Build / Manage Configurations...
-** Rename "Release" to "Makefile"
-** <code>Ok</code>
-* Project / Properties / C/C++ Build / Tool Chain Editor 
-** Current Builder: Gnu Make Builder
-** <code>Ok</code>
-* Project / Properties / C/C++ Build 
-** uncheck: Generate Makefiles automatically
-** Build Directory: ${workspace_loc:/dLabPro}/
-** <code>Ok</code>
-
-=====4. Add Build Targets=====
-* Open dLabPro/Makefile
-* in the outline view right-click the entries CLEANALL, DEBUG, and RELEASE and select "Add make Target"
-
-====Build====
-* Make Target view
-** double-click CLEANALL, DEBUG, or RELEASE
