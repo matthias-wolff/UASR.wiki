@@ -2,7 +2,7 @@ These installation instructions use command line tools only. See [[Installation 
 
 ====Prerequisites====
 You need:
-* a Git or an SVN command line Client.
+* a Git or SVN command line Client.
 
 ====Project Setup====
 =====1. Environment Variables=====
@@ -15,16 +15,13 @@ You need:
 |}
 
 =====2. Check-out=====
-Using GIT (2a) - ''or'' - SVN (2b):
+Using Git (2a) - ''or'' - SVN (2b):
 
-======2a) GIT======
-  cd <workspace>
-  git clone https://github.com/matthias-wolff/dLabPro.git dLabPro
+======2a) Git======
+  cd <workspace_loc>
+  git clone https://github.com/matthias-wolff/UASR.git uasr
 
 ======2b) SVN======
-  cd <workspace>
-  svn co https://github.com/matthias-wolff/dLabPro/trunk dLabPro
+  cd <Workspace_loc>
+  svn co https://github.com/matthias-wolff/UASR/trunk uasr
 
-====Build====
-  cd <workspace>/dLabPro
-  make -sk -f Makefile RELEASE
