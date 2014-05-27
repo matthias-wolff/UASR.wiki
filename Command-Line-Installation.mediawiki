@@ -1,0 +1,30 @@
+These installation instructions use command line tools only. See [[Installation Using Eclipse 4.3 (Kepler)]] for instructions how to setup an Eclipse workspace.
+
+====Prerequisites====
+You need:
+* an SVN command line Client.
+
+====Project Setup====
+=====1. Environment Variables=====
+{|
+| <tt>UASR_HOME</tt> || required
+| UASR home folder <tt>&lt;workspace_loc&gt;/uasr</tt>
+|-
+| <tt>PATH</tt> || recommended
+| add the followings folders <tt>&lt;workspace_loc&gt;/uasr/scripts/dlabpro</tt> and <tt>&lt;workspace_loc&gt;/uasr/scripts/dlabpro/tools</tt>
+|}
+
+=====2. Check-out=====
+Using GIT (2a) - ''or'' - SVN (2b):
+
+======2a) GIT======
+  cd <workspace>
+  git clone https://github.com/matthias-wolff/dLabPro.git dLabPro
+
+======2b) SVN======
+  cd <workspace>
+  svn co https://github.com/matthias-wolff/dLabPro/trunk dLabPro
+
+====Build====
+  cd <workspace>/dLabPro
+  make -sk -f Makefile RELEASE
