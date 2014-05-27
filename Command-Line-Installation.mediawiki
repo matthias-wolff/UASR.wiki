@@ -2,10 +2,14 @@ These installation instructions use command line tools only. See [[Installation 
 
 ====Prerequisites====
 You need:
-* a Git or SVN command line Client.
+{|
+| [https://github.com/matthias-wolff/dLabPro dLabPro] (see [https://github.com/matthias-wolff/dLabPro/wiki/Command-Line-Installation here] for Installation instructions) || required
+|-
+| a Git or SVN command line client || required
+|}
 
 ====Project Setup====
-=====1. Environment Variables=====
+=====1. Set/Modify Environment Variables=====
 {|
 | <tt>UASR_HOME</tt> || required
 | UASR home folder <tt>&lt;workspace_loc&gt;/uasr</tt>
@@ -22,6 +26,6 @@ Using Git (2a) - ''or'' - SVN (2b):
   git clone https://github.com/matthias-wolff/UASR.git uasr
 
 ======2b) SVN======
-  cd <Workspace_loc>
+  cd <workspace_loc>
   svn co https://github.com/matthias-wolff/UASR/trunk uasr
 
