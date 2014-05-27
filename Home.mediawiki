@@ -7,5 +7,5 @@
 * [[Command Line Installation|Using command line tools]]
 
 ====Related Projects====
-* [https://github.com/matthias-wolff/dLabPro dLabPro
+* [https://github.com/matthias-wolff/dLabPro dLabPro]
 * [https://github.com/matthias-wolff/dLabPro-Plugin dLabPro Eclipse Plug-In]
