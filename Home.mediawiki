@@ -1,5 +1,5 @@
 ====Manuals====
-* [https://www-docs.tu-cottbus.de/kommunikationstechnik/uasr/manual Manual]
+* [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/uasr/manual Manual]
 
 ====Installation====
 * /TODO: Release.../
