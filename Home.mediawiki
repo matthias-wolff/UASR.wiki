@@ -1,5 +1,5 @@
 ====Manuals====
-* [https://www-docs.tu-cottbus.de/kommunikationstechnik/public/uasr/manual Manual]
+* [https://rawgit.com/matthias-wolff/UASR/master/manual/index.html Manual]
 
 ====Installation====
 * /TODO: Release.../
