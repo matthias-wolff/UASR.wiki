@@ -5,7 +5,7 @@ You need:
 {|
 !colspan="2"|Software
 |-
-| [https://github.com/matthias-wolff/dLabPro dLabPro] (see [https://github.com/matthias-wolff/dLabPro/wiki/Installation-Using-Eclipse-4.3-(Kepler) here] for Installation instructions) || required
+| [https://github.com/matthias-wolff/dLabPro/wiki dLabPro] || required
 |-
 !colspan="2"|Eclipse Plug-Ins
 |-
