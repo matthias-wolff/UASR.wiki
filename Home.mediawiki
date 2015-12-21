@@ -3,7 +3,7 @@
 
 ====Installation====
 * /TODO: Release.../
-* [[Installation Using Eclipse 4.3 (Kepler)|Using Eclipse 4.3 (Kepler)]]
+* [[Installation Using Eclipse|Using Eclipse]]
 * [[Command Line Installation|Using command line tools]]
 
 ====Related Projects====
