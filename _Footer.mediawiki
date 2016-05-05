@@ -1,5 +1,5 @@
 Copyright 2013-2016 UASR contributors (see [https://github.com/matthias-wolff/UASR/blob/master/COPYRIGHT COPYRIGHT file]) 
 * [https://www.b-tu.de/en/fg-kommunikationstechnik/ Chair of Communications Engineering, BTU Cottbus-Senftenberg]
-* [http://www.izfp-d.fraunhofer.de/english-izfp-d/index.html Fraunhofer Institute for Ceramic Technologies and Systems - 
+* [http://www.izfp-d.fraunhofer.de/english-izfp-d/index.html Fraunhofer Institute for Ceramic Technologies and Systems, Dresden] 
 * [http://www.ias.et.tu-dresden.de/ias/index.php?id=62&L=1 Chair of System Theory and Speech Technology, TU Dresden]
 Materials Diagnostics, IKTS-MD Dresden]
